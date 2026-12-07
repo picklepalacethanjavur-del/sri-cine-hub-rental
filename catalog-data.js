@@ -73,18 +73,18 @@ window.SRI_CATALOG = [
       { n: "Wireless Nucleus N", d: "Tilta Nucleus-Nano compact wireless follow-focus system.", image: "https://cdn.uniquephoto.com/resources/uniquephoto/images/products/processed/TIL2054.zoom.a.jpeg", imageSource: "https://www.uniquephoto.com/product/tilta-nucleus-nano-wireless-lens-control-system-with-nucleus-m-motor" },
       { n: "Hollyland Mars 400", d: "Hollyland Mars 400S wireless SDI/HDMI video transmitter and receiver.", image: "https://d1rzxhvrtciqq1.cloudfront.net/uploads/images/listingimage/1181051/image/big-87af07288b6d21c4412b498f6241fb5c.png", imageSource: "https://www.sharegrid.com/denver/l/144187-hollyland-mars-400s-wireless-sdi-hdmi-video-transmitter-and" },
       { n: "Hollyland 300", d: "Hollyland Mars 300 wireless HDMI video transmitter and receiver set.", image: "https://www.ormsdirect.co.za/cdn/shop/products/hollyland-mars-300-dual-hdmi-wireless-video-transmitter-and-receiver-set-front.webp?v=1678096028&width=1024", imageSource: "https://www.ormsdirect.co.za/collections/hollyland" },
-      { n: "Crane 3S Pro", d: "Production accessory." },
-      { n: "Track & Trolley", d: "Production accessory." },
-      { n: "Slider", d: "Production accessory." },
-      { n: "Lapel Mic E4", d: "Production accessory." },
-      { n: "Wireless S02 Mic", d: "Production accessory." }
+      { n: "Crane 3S Pro", d: "Production accessory.", image: "/equipment/crane-3s-pro.jpg", imageSource: "https://www.mcbaincamera.com/productdetail.php?mcbain_id=3196157.1" },
+      { n: "Track & Trolley", d: "Production accessory.", image: "/equipment/track-trolley.jpg", imageSource: "https://photocinerent.com/en/grip/dolly-rails/gfm-track-dolly-xl" },
+      { n: "Slider", d: "Production accessory.", image: "/equipment/slider.jpg", imageSource: "https://nhatnguyencamera.com/slider-yc-onion-hot-dog-manual-prlx-pan-bo-thanh-truot-gan-may-anh-ho-tro-quay-phim-dieu-khien-thu-cong-chinh-hangsize-120cm-p37880354.html" },
+      { n: "Lapel Mic E4", d: "Production accessory.", image: "/equipment/lapel-mic-e4.jpg", imageSource: "https://www.musicarts.com/sennheiser-me-4-cardioid-electret-condenser-lavalier-with-clip-and-windscreen-main0518425" },
+      { n: "Wireless S02 Mic", d: "Production accessory.", image: "/equipment/wireless-s02-mic.jpg", imageSource: "https://www.sony.jp/pro-cam/products/UWP-D21/" }
     ]
   },
   {
     category: "Transport",
     items: [
-      { n: "Tempo Traveller + 40KW Genset", d: "Production transport." },
-      { n: "Eeco", d: "Production transport." }
+      { n: "Tempo Traveller + 40KW Genset", d: "Production transport.", image: "/equipment/tempo-traveller.jpg", imageSource: "https://lh3.googleusercontent.com/grass-cs/AABkmLeczhIt84ClGEHPR8XGzfaLqFAy3Sz4qTk0lB8Nra_0iB-qvTzkfXk2lSJFuF_uu1lkEyYqzk4V7aMajZSVbrEKP7BYARqfPYNG7AX79TC1qNYU6T-uwtwJaNFS21Oqlj45h7bOMl-eBOY" },
+      { n: "Eeco", d: "Production transport.", image: "/equipment/eeco.jpg", imageSource: "https://caronphone.com/maruti-suzuki-cars/eeco" }
     ]
   },
   {
