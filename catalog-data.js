@@ -90,25 +90,25 @@ window.SRI_CATALOG = [
   {
     category: "Genset",
     items: [
-      { n: "7KV (Honda Mini)", d: "Power / generator." },
-      { n: "45KV (with Tempo Traveller)", d: "Power / generator." }
+      { n: "7KV (Honda Mini)", d: "Power / generator.", image: "/equipment/7kv-honda-mini.jpg", imageSource: "https://www.deepakengineering.co.in/honda-portable-genrator.html" },
+      { n: "45KV (with Tempo Traveller)", d: "Power / generator.", image: "/equipment/tempo-traveller.jpg", imageSource: "https://lh3.googleusercontent.com/grass-cs/AABkmLeczhIt84ClGEHPR8XGzfaLqFAy3Sz4qTk0lB8Nra_0iB-qvTzkfXk2lSJFuF_uu1lkEyYqzk4V7aMajZSVbrEKP7BYARqfPYNG7AX79TC1qNYU6T-uwtwJaNFS21Oqlj45h7bOMl-eBOY" }
     ]
   },
   {
     category: "Grip",
     items: [
-      { n: "C-Stand", d: "Heavy-duty C-stand with grip head and arm for lights, flags and modifiers.", image: "https://images.booqablecdn.com/uploads/a68064c4a195a9cf1ba62f1992e88d25/photo/photo/fa457e62-afc7-42c3-99dd-62e2f81f3dc0/1707637152-61598314065233-0225-0380/cstand_40in_c_spring-loaded-base_756140_04_web_1024x1024_2x.jpg", imageSource: "https://www.msegrip.com/products/40-double-riser-spring-loaded-folding-c-stand-w-grip-head-arm" },
-      { n: "Par Stand", d: "Heavy-duty combination stand for professional lighting fixtures.", image: "https://unitedbroadcast.com/cdn/shop/files/1767351055_187164.jpg?v=1777885835", imageSource: "https://unitedbroadcast.com/products/matthews-hollywood-combo-triple-riser-stand-silver-14-8" },
-      { n: "Boom Rod", d: "Grip & rigging." },
-      { n: "Frame 10x10", d: "Grip & rigging." },
-      { n: "Frame 12x12", d: "12×12 ft overhead frame for diffusion, bounce and light-control textiles.", image: "https://specular-assets.spicyweb.net.au/media/Brands-A-D/Avenger/_650x650_letterbox_center-center_none_ffffff/AVE-H2512-01.jpg", imageSource: "https://specular.com.au/avenger-h2512-butterfly-overhead-compact-foldaway-scrim-frame-12x12-ft-3-6m-x-3-6m" },
-      { n: "Lolly Board", d: "Silver reflector board for bouncing and shaping light on set.", image: "https://images.booqablecdn.com/uploads/a68064c4a195a9cf1ba62f1992e88d25/photo/photo/4385bd6f-acdb-41d4-933a-715330f6bbbd/470c000_-_4x4_Silver_Bounceboard.JPG", imageSource: "https://kauaigripandlighting.com/products/18-x-24-scrims-flags" },
-      { n: "Green Screen", d: "Grip & rigging." },
-      { n: "Stand Head", d: "Multi-socket grip head for mounting arms, flags and lighting modifiers.", image: "https://cdn.manfrotto.com/media/catalog/product/g/r/grip-head-avenger-2-12-black-d200-01.jpg", imageSource: "https://www.manfrotto.com/global-en/grip-head-2-1-2-black-d200b/" },
-      { n: "Silver Ladder", d: "Grip & rigging." },
-      { n: "C-Stand Small", d: "Grip & rigging." },
-      { n: "Stand Bag", d: "Padded carrying bag for light stands and grip equipment.", image: "https://uk.neewer.com/cdn/shop/products/10101877.jpg?v=1694770714&width=1600", imageSource: "https://uk.neewer.com/products/neewer-47-1-2m-tripod-carrying-case-66602150" },
-      { n: "Flag", d: "Black production flag for blocking spill and shaping light.", image: "https://filmequipmentstore.com/cdn/shop/products/Matthews_169062_24x36_Flag_1315341504000_32828.jpg?v=1552386878", imageSource: "https://filmequipmentstore.com/products/matthews-24x36-flag-169062" }
+      { n: "C-Stand", d: "Heavy-duty C-stand with grip head and arm for lights, flags and modifiers.", image: "/equipment/c-stand.jpg", imageSource: "https://www.msegrip.com/products/40-double-riser-spring-loaded-folding-c-stand-w-grip-head-arm" },
+      { n: "Par Stand", d: "Heavy-duty combination stand for professional lighting fixtures.", image: "/equipment/par-stand.jpg", imageSource: "https://unitedbroadcast.com/products/matthews-hollywood-combo-triple-riser-stand-silver-14-8" },
+      { n: "Boom Rod", d: "Grip & rigging.", image: "/equipment/boom-rod.jpg", imageSource: "https://www.thomann.nl/manfrotto_d600_mini_boom_arm.htm" },
+      { n: "Frame 10x10", d: "Grip & rigging.", image: "/equipment/frame-10x10.jpg", imageSource: "https://www.vlite.com.br/suportes-iluminacao/suporte-rebatedor/kit-butterfly-difusor-3x3-metros-v-lite-com-bolsa" },
+      { n: "Frame 12x12", d: "12×12 ft overhead frame for diffusion, bounce and light-control textiles.", image: "/equipment/frame-12x12.jpg", imageSource: "https://specular.com.au/avenger-h2512-butterfly-overhead-compact-foldaway-scrim-frame-12x12-ft-3-6m-x-3-6m" },
+      { n: "Lolly Board", d: "Silver reflector board for bouncing and shaping light on set.", image: "/equipment/lolly-board.jpg", imageSource: "https://kauaigripandlighting.com/products/18-x-24-scrims-flags" },
+      { n: "Green Screen", d: "Grip & rigging.", image: "/equipment/green-screen.jpg", imageSource: "https://www.fnac.com/Kit-complet-fond-studio-Starblitz-Chromakey-Vert/a16031843/w-4" },
+      { n: "Stand Head", d: "Multi-socket grip head for mounting arms, flags and lighting modifiers.", image: "/equipment/stand-head.jpg", imageSource: "https://www.manfrotto.com/global-en/grip-head-2-1-2-black-d200b/" },
+      { n: "Silver Ladder", d: "Grip & rigging.", image: "/equipment/silver-ladder.jpg", imageSource: "https://mytoolswiss.ch/de/leitern-trittleitern-gerueste/373-alu-klappleiter-4-stufen-technocraft.html" },
+      { n: "C-Stand Small", d: "Grip & rigging.", image: "/equipment/c-stand-small.jpg", imageSource: "https://www.bhphotovideo.com/c/product/690971-REG/Matthews_B756020_C_Stand_with_Sliding.html" },
+      { n: "Stand Bag", d: "Padded carrying bag for light stands and grip equipment.", image: "/equipment/stand-bag.jpg", imageSource: "https://uk.neewer.com/products/neewer-47-1-2m-tripod-carrying-case-66602150" },
+      { n: "Flag", d: "Black production flag for blocking spill and shaping light.", image: "/equipment/Matthews_169062_24x36_Flag.jpg", imageSource: "https://filmequipmentstore.com/products/matthews-24x36-flag-169062" }
     ]
   }
 ];
